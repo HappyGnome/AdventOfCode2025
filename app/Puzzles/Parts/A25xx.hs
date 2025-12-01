@@ -43,7 +43,6 @@ exec = do
 
     exec1 inpPathBase inpPath0 inpPath1
     exec2 inpPathBase inpPath0 inpPath1
-    exec3 inpPathBase inpPath0 inpPath1
     execDebug inpPathBase inpPath0 inpPath1
 
 --------------------------
@@ -52,7 +51,7 @@ exec1 :: String -> String -> String -> IO()
 exec1 inpPathBase inpPath0 inpPath1 = do
     let 
         --inpPath2 = inpPathBase ++ "Test2.txt"
-{-@@-} inpPath = inpPath0         -- Choose Test or Input here 
+{-@@1-}inpPath = inpPath0         -- Choose Test or Input here 
 
     ls <- IOH.getFileLines inpPath
     printSoln "Part 1" inpPath $ solve1 $ parseLines ls
@@ -63,21 +62,10 @@ exec2 :: String -> String -> String -> IO()
 exec2 inpPathBase inpPath0 inpPath1 = do
     let 
         --inpPath2 = inpPathBase ++ "Test2.txt"
- {-@@-} inpPath = inpPath0         -- Choose Test or Input here 
+ {-@@2-}inpPath = inpPath0         -- Choose Test or Input here 
 
     ls <- IOH.getFileLines inpPath
     printSoln "Part 2" inpPath $ solve2 $ parseLines ls
-
---------------------------
--- Entry point for Part 3
-exec3 :: String -> String -> String -> IO()
-exec3 inpPathBase inpPath0 inpPath1 = do
-    let 
-        --inpPath2 = inpPathBase ++ "Test2.txt"
- {-@@-} inpPath = inpPath0         -- Choose Test or Input here 
-
-    ls <- IOH.getFileLines inpPath
-    printSoln "Part 3" inpPath $ solve3 $ parseLines ls
 
 --------------------------
 -- Entry point for optional debug ops
@@ -104,15 +92,11 @@ parseLines ls =
 -- Solver
 
 solve1 :: ParseLineResult ->  Maybe Int
-solve1 plr =
+solve1 plr = -- @@1
     Nothing
 
 solve2 :: ParseLineResult -> Maybe Int
-solve2 plr = 
-    Nothing
-
-solve3 :: ParseLineResult -> Maybe Int
-solve3 plr =
+solve2 plr = -- @@2
     Nothing
 
 solveDebug :: ParseLineResult ->  IO()
