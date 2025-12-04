@@ -34,7 +34,7 @@ import Norms
 import ArithEx
 
 
-
+problemNumber :: String
 problemNumber = "A25xx" -- <<Current<<
 
 -- Entry point. Control which steps to run here
