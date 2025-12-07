@@ -57,7 +57,7 @@ exec1 inpPathBase inpPath0 inpPath1 = do
         --inpPath2 = inpPathBase ++ "Test2.txt"
 {-@@-}inpPath = inpPath1         -- Choose Test or Input here 
 
-    readParseSolve (problemNumber ++ " / Part 1") inpPath parseLines solve1
+    readParseSolve' (problemNumber ++ " / Part 1") inpPath parseLines solve1
 
 --------------------------
 -- Entry point for Part 2
@@ -67,7 +67,7 @@ exec2 inpPathBase inpPath0 inpPath1 = do
         --inpPath2 = inpPathBase ++ "Test2.txt"
  {-@@-}inpPath = inpPath1         -- Choose Test or Input here 
 
-    readParseSolve (problemNumber ++ " / Part 2") inpPath parseLines solve2
+    readParseSolve' (problemNumber ++ " / Part 2") inpPath parseLines solve2
 
 --------------------------
 -- Entry point for optional debug ops
