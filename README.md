@@ -33,10 +33,10 @@ In the pages linked below are some brief discussions of the key points of the pr
 * `AdventOfCode2025.cabal` is the project cabal file - specifying lib dependencies, project modules and options 
 * `app/Main.hs` is the entry point for the app (simply runs `exec` in today's challenge module)
 * `app/Common` contains some implementations of common algorithms and helper methods the author has built up when working on similar problems
-* `app/Puzzles/Input` contains a folder per challenge attempted, each containing input and test inputs
+* `app/Puzzles/Input` contains a folder per challenge attempted (excluded in this repo).
 * `app/Puzzles/Parts` contains one Haskell file (module) per puzzle
 
 # Copyright
 Unless otherwise stated, the content of this repo is Copyright (2025) of HappyGnome.
 
-HappyGnome does not assert copyright on the puzzle inputs that are included as components of the respective solutions. Advent of Code may assert copyright on the use of these inputs in other cases. 
+HappyGnome does not assert copyright on the puzzle inputs that are included as components of the respective solutions.
