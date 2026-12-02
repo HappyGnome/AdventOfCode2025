@@ -38,5 +38,3 @@ In the pages linked below are some brief discussions of the key points of the pr
 
 # Copyright
 Unless otherwise stated, the content of this repo is Copyright (2025) of HappyGnome.
-
-HappyGnome does not assert copyright on the puzzle inputs that are included as components of the respective solutions.
